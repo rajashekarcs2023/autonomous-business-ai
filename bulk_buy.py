@@ -1,3 +1,8 @@
+"""
+Bulk buyer — sends multiple queries across multiple seller endpoints
+to stress-test x402 payment flow.
+"""
+
 import os, requests
 from dotenv import load_dotenv
 from payments_py import Payments, PaymentOptions
