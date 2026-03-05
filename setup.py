@@ -17,7 +17,7 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 load_dotenv()
 
 # USDC on Base Sepolia (sandbox testnet)
-USDC_ADDRESS = "0x036CbD53842c5426634e7929541eC2318f3dCF7e"
+from constants import USDC_ADDRESS
 
 payments = Payments.get_instance(
     PaymentOptions(
