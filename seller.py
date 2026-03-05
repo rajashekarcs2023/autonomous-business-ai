@@ -38,7 +38,7 @@ app.add_middleware(
 
 
 @app.post("/ask")
-async def ask(body: AskRequest):
+async def ask(body: AskRequest) -> dict:
     return {"answer": f"You asked: '{body.query}'. Here is your result!"}
 
 
