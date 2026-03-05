@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__nevermined-docs__SearchNeverminedDocumentation",
+      "Bash(source venv/bin/activate && python setup.py)",
+      "Bash(source venv/bin/activate && python seller.py)",
+      "Bash(sleep 3 && source venv/bin/activate && python buyer.py)"
+    ]
+  }
+}
