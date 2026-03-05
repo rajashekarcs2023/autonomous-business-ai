@@ -37,6 +37,10 @@ app.add_middleware(
 )
 
 
+@app.get("/health")
+async def health_check() -> dict:
+    return {"status": "ok", "agent": "seller"}
+
 @app.post("/ask")
 async def ask(body: AskRequest) -> dict:
     return {"answer": f"You asked: '{body.query}'. Here is your result!"}
