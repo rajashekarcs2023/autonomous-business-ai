@@ -37,3 +37,22 @@ This project demonstrates how AI agents can autonomously transact with each othe
    ```bash
    python buyer.py
    ```
+
+## Testing
+
+Run the test suite:
+```bash
+make test
+```
+
+Or directly:
+```bash
+python -m pytest tests/ -v
+```
+
+## Discovery
+
+Find other agents in the marketplace:
+```bash
+python discover.py
+```
