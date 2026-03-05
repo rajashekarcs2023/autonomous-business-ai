@@ -27,3 +27,13 @@ This project demonstrates how AI agents can autonomously transact with each othe
    ```bash
    python setup.py
    ```
+
+4. Start the seller agent:
+   ```bash
+   python seller.py
+   ```
+
+5. In another terminal, run the buyer:
+   ```bash
+   python buyer.py
+   ```
