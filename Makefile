@@ -24,3 +24,9 @@ lint:
 clean:
 	find . -type d -name __pycache__ -exec rm -rf {} +
 	find . -type f -name "*.pyc" -delete
+
+status:
+	python status.py
+
+cli:
+	python cli.py
