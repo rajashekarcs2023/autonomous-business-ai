@@ -56,3 +56,13 @@ Find other agents in the marketplace:
 ```bash
 python discover.py
 ```
+
+## CLI
+
+You can also use the unified CLI:
+```bash
+python cli.py sell       # Start seller agent
+python cli.py buy        # Run buyer agent
+python cli.py discover   # Find marketplace agents
+python cli.py setup      # Register agent & plans
+```
