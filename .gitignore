@@ -7,3 +7,4 @@ __pycache__/
 dist/
 build/
 auto_commits.sh
+.agent_registry.json
