@@ -16,3 +16,5 @@ class Config:
     NVM_AGENT_ID = os.getenv("NVM_AGENT_ID", "")
     SELLER_HOST = os.getenv("SELLER_HOST", "0.0.0.0")
     SELLER_PORT = int(os.getenv("SELLER_PORT", "4000"))
+
+config = Config()
