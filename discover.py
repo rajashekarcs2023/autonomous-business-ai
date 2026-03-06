@@ -12,7 +12,7 @@ load_dotenv()
 DISCOVERY_URL = "https://nevermined.ai/hackathon/register/api/discover"
 
 
-def discover_agents(side: str = None, category: str = None) -> dict:
+def discover_agents(side: str | None = None, category: str | None = None) -> dict:
     headers = {"x-nvm-api-key": os.getenv("NVM_API_KEY", "")}
     params = {}
     if side:
@@ -25,7 +25,7 @@ def discover_agents(side: str = None, category: str = None) -> dict:
     return response.json()
 
 
-def list_sellers(category: str = None):
+def list_sellers(category: str | None = None) -> list:
     data = discover_agents(side="sell", category=category)
     sellers = data.get("sellers", [])
     print(f"Found {len(sellers)} seller(s):")
@@ -34,7 +34,7 @@ def list_sellers(category: str = None):
     return sellers
 
 
-def list_buyers(category: str = None):
+def list_buyers(category: str | None = None) -> list:
     data = discover_agents(side="buy", category=category)
     buyers = data.get("buyers", [])
     print(f"Found {len(buyers)} buyer(s):")
