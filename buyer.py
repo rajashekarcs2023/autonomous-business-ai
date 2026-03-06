@@ -21,7 +21,7 @@ SELLER_URL = "http://localhost:4000"
 PLAN_ID = os.getenv("NVM_PLAN_ID", "")
 
 
-def main():
+def main() -> None:
     with httpx.Client(timeout=30.0) as client:
         # Step 1: Hit endpoint without token → expect 402
         res = client.post(f"{SELLER_URL}/ask", json={"query": "What is AI?"})
