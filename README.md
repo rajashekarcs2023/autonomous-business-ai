@@ -1,5 +1,8 @@
 # Autonomous Business AI
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+
 An AI-powered autonomous agent that can sell and buy services using Nevermined's x402 payment protocol on the blockchain.
 
 ## Overview
