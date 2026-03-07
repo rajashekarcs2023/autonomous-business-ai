@@ -1,0 +1,6 @@
+.env
+.trinity/
+.claude/
+__pycache__/
+*.pyc
+venv/

@@ -1,0 +1,12 @@
+name: busybeeais
+display_name: "BusyBeeAIs — Agentic Business Intelligence"
+description: "Three specialized AI agents: Market Intelligence, Deep Research, and Talent Scout. Powered by Exa real-time search + OpenAI. Pay-per-query."
+resources:
+  cpu: "2"
+  memory: "4g"
+tags:
+  - ai
+  - research
+  - intelligence
+  - exa
+  - business
