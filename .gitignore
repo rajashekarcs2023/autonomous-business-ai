@@ -1,5 +1,9 @@
 venv/
 .env
+
+# Ignore all .md files except README.md
+*.md
+!README.md
 __pycache__/
 *.pyc
 .DS_Store
